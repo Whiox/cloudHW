@@ -3,4 +3,4 @@
 
 Вот. яндекс клауд консоль
 
-![1](task1.png)
+![1](screenshots/task1.png)
