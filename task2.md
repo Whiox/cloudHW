@@ -5,13 +5,13 @@
 
 - Создал сеть cloud-hw-net
 
-![1](task2-1.png)
+![1](screenshots/task2-1.png)
 
 ### Подсеть
 
 - Создал подсеть cloud-hw-subnet-1
 
-![1](task2-2.png)
+![1](screenshots/task2-2.png)
 
 ### ВМ
 
@@ -23,9 +23,9 @@
 - Внутренний IP ВМ: 192.168.10.34.
 - Внешний IP ВМ: 153.51.175.38.
 
-![1](task2-3-1.png)
-![1](task2-3-2.png)
+![1](screenshots/task2-3-1.png)
+![1](screenshots/task2-3-2.png)
 
 ## Подключился по SSH
 
-![1](task2-4.png)
+![1](screenshots/task2-4.png)
